@@ -88,7 +88,7 @@ export interface StoreLocation {
   distanceKm: number;
   openHours: string;
   isOpen: boolean;
-  phone: string;
+  phone?: string;
   features: string[];
   lat: number;
   lng: number;
